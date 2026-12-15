@@ -1,0 +1,23 @@
+.book-card {
+    height: 100%;
+    margin-bottom: 20px;
+}
+
+.book-card .card-body {
+    display: flex;
+    flex-direction: column;
+}
+
+.book-card .card-text {
+    flex-grow: 1;
+}
+
+.login-form,
+.register-form {
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.admin-dashboard .card {
+    margin-bottom: 20px;
+}
